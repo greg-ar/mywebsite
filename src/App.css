@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Techfont';
+  src: local('Techfont'), 
+    url('./fonts/techfont/Techfont.ttf') format("truetype");
+}
+
+.mypage {
+  background-image: 
+    url('../public/assets/media/boskampi-programming-1873854.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}

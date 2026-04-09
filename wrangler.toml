@@ -1,0 +1,24 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "portfolio"
+main = "worker/main.ts"
+compatibility_date = "2026-04-09"
+workers_dev = false
+
+[assets]
+directory = "dist"
+not_found_handling= "single-page-application"
+
+[route]
+pattern = "gregar.dev/*"
+zone_name = "gregar.dev"
+
+[env.staging]
+name = "my-worker-staging"
+
+  [env.staging.route]
+  pattern = "staging.gregar.dev/*"
+  zone_name = "gregar.dev"
+
+  [[env.staging.kv_namespaces]]
+  binding = "<MY_NAMESPACE>"
+  id = "<STAGING_KV_ID>"
