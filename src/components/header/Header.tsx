@@ -11,7 +11,7 @@ export default function Header(){
             <Toolbar>
                 <Typography variant="h6" sx={{fontFamily:'Techfont'}}>Gregory Arapis - Fullstack Developer</Typography>
                 <NavBar />
-                <IconButton aria-label="git-hub" href="https://github.com/greg-ar" target="_blank">
+                <IconButton aria-label="git-hub" href="https://github.com/gregardev" target="_blank">
                     <GitHubIcon fontSize="large"/>
                 </IconButton>
                 <IconButton aria-label="git-hub" href="https://www.linkedin.com/in/gregardev" target="_blank">
